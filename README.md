@@ -553,4 +553,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0138-copy-list-with-random-pointer](https://github.com/rootdevansh/leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
+| [0725-split-linked-list-in-parts](https://github.com/rootdevansh/leetcode-solutions/tree/master/0725-split-linked-list-in-parts) |
 <!---LeetCode Topics End-->
