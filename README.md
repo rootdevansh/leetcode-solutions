@@ -552,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0092-reverse-linked-list-ii](https://github.com/rootdevansh/leetcode-solutions/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/rootdevansh/leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0725-split-linked-list-in-parts](https://github.com/rootdevansh/leetcode-solutions/tree/master/0725-split-linked-list-in-parts) |
 <!---LeetCode Topics End-->
